@@ -9,7 +9,7 @@ function AppNavbar() {
   return (
     <Navbar expand="lg" className="bg-body-tertiary" fixed="top">
       <Container>
-        <Link className="navbar-brand" to={"/"}>cartApp</Link>
+        <Link className="navbar-brand" to={"/"}>Cart App</Link>
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
           <Nav className="me-auto">
